@@ -1,0 +1,131 @@
+:root {
+  --bg-start: #f8fafc;
+  --bg-end: #e2e8f0;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #0f766e;
+  --accent-dark: #115e59;
+  --error: #b91c1c;
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--text);
+  background: linear-gradient(160deg, var(--bg-start), var(--bg-end));
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.app {
+  width: min(680px, 100%);
+  background: var(--card);
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.intro {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+.workout-form {
+  display: grid;
+  gap: 0.8rem;
+}
+
+fieldset {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+  display: flex;
+  gap: 1rem;
+}
+
+legend {
+  padding: 0 0.25rem;
+  color: var(--muted);
+}
+
+label {
+  font-weight: 600;
+}
+
+input[type="number"] {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 0.75rem;
+  font-size: 1rem;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.8rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--accent-dark);
+}
+
+.result {
+  margin-top: 1rem;
+  border-radius: 12px;
+  background: #f8fafc;
+  padding: 1rem;
+  min-height: 72px;
+}
+
+.result.error {
+  color: var(--error);
+  border: 1px solid #fecaca;
+  background: #fff1f2;
+}
+
+.landmark-card {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.landmark-card img {
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.stats {
+  display: grid;
+  gap: 0.3rem;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .app {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+}
